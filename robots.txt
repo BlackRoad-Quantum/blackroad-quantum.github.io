@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blackroad-quantum.github.io/sitemap.xml
